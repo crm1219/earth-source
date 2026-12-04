@@ -324,7 +324,3 @@ def assign_coords(df, unit):
   result[Y_COORD] = y_coords
 
   return result
-
-  
-    
-    
