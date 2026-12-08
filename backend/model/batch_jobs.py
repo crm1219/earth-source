@@ -164,7 +164,7 @@ def process_job(model, job_id, project_id, output_name="ebk"):
   if output_name not in ["ebk", "classification"]:
         raise ValueError("Output must be classification or ebk")
 
-  print("this is running!!!!")
+  print("CONVEX_URL")
     
   #Ensure the job is ready
   job_ready = client.query(
