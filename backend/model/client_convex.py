@@ -5,6 +5,8 @@ from convex import ConvexClient
 
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
+print(os.environ["CONVEX_URL"])
+
 
 def get_client_url(deploy_url):
   #establish approved urls instead of only one
@@ -16,8 +18,6 @@ def get_client_url(deploy_url):
   }
 
   deploy_url = deploy_url.rstrip('/')
-
-  print(deploy_url)
 
   if deploy_url not in approved_urls:
     raise ValueError("This is not an approved Convex deployment")
