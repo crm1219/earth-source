@@ -17,6 +17,8 @@ def get_client_url(deploy_url):
 
   deploy_url = deploy_url.rstrip('/')
 
+  print(deploy_url)
+
   if deploy_url not in approved_urls:
     raise ValueError("This is not an approved Convex deployment")
 
